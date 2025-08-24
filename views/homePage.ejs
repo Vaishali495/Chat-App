@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <!-- icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- css -->
+    <link rel="stylesheet" href="./stylesheets/style.css">
+    <!-- script -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./javaScripts/user.js" defer></script>
+</head>
+
+<body>
+    <h3 id="heading">Welcome <%= username %>
+    </h3>
+    <input type="hidden" id="senderId" value="<%= userId %>">
+    <!-- <p id="msg">Select a chat to start messaging</p> -->
+
+    <div class="chat-container">
+        <!-- Profile Bar with Profile Icon -->
+        <div class="profile-bar">
+                <i class="ri-user-3-fill profile-icon"></i>
+        </div>
+
+        <!-- Profile Pop-up -->
+        <div class="profile-popup" id="profilePopup">
+            <!-- <img src="/images/profileImg.png" alt="Profile Picture" class="profile-picture">
+            <h2>Vaishali1845</h2>
+            <p>Email: vaishali.223037@maimt.com</p>
+            <p>Gender: Female</p> -->
+
+            <!-- Logout Button -->
+            <!-- <button class="logout-button" id="logoutButton">Log Out</button> -->
+        </div>
+        <!-- Left Sidebar - Connected Users -->
+        <div class="sidebar left-sidebar">
+            <div class="header">
+                <h2>Connected Users</h2>
+            </div>
+            <ul class="user-list">
+                <!-- <li class="user">
+                    <img src="../images/profileImg.png" alt="User 1">
+                    <div class="user-info">
+                        <h3>User 1</h3>
+                            <input type="hidden" id="receiverId" value="<%#= userId %>">
+                        <p>Online</p>
+                    </div>
+                </li> -->
+            </ul>
+        </div>
+
+        <!-- Middle Chat Area -->
+        <div id="chat-area" class="chat-area hidden">
+            <div class="chat-header">
+                <h2>Chats</h2>
+                <p id="area-name"></p>
+            </div>
+            <div id="all-message" class="chat-messages">
+                <!-- <div class="message sent">Hello user 1!</div>
+                <div class="message received">Hey user 2!</div> -->
+                <!-- More messages here -->
+            </div>
+            <div class="chat-input">
+                <input type="text" id="msg-input" placeholder="Type a message">
+                <button class="send-button" id="send-btn">Send</button>
+            </div>
+        </div>
+
+        <div id="init-chat-area" class="chat-area">
+            <p class="init-message" >Select a chat to start messaging</p>
+        </div>
+
+        <!-- Right Sidebar - All Users -->
+        <div class="sidebar right-sidebar">
+            <div class="header">
+                <h2>All Users</h2>
+            </div>
+            <ul class="user-list">
+                <% for(const user of updatedUsers){ %>
+                    <li class="user">
+                        <img src="<%= user.profilePicture %>" alt="<%= user.username %>">
+                        <div class="user-info">
+                            <h3 class="receiver-name" ><%= user.username %></h3>
+                            <input type="hidden" id="receiverIdFromAll" value="<%= user._id%>">
+                            <p><%= user.isOnline ? 'online' : 'offline' %></p>
+                        </div>
+                    </li>
+                <% } %>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+/* Same background color as the Login and UI */
+body {
+    background-color: #1f2c33;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.signup-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-box {
+    background-color: #2a3942;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+}
+
+.signup-box h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    color: #b0b3b5;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #3a4b52;
+    color: white;
+}
+
+.input-group input:focus {
+    outline: none;
+    background-color: #4a5d65;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #56c3a0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #44a684;
+}
+
+p {
+    color: #b0b3b5;
+    margin-top: 20px;
+}
+
+p a {
+    color: #56c3a0;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+.radio-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input[type="radio"] {
+    accent-color: #56c3a0; /* Custom color for selected radio button */
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.radio-flex{
+    display: flex;
+}
+
+.message{
+    color:red;
+}

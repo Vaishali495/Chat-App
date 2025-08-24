@@ -1,0 +1,15 @@
+// contacts: [{
+//     type: mongoose.Schema.Types.ObjectId, 
+//     ref: 'User'
+// }], // List of contacts for each user
+// chatRooms: [{ 
+//     type: mongoose.Schema.Types.ObjectId, 
+//     ref: 'ChatRoom' 
+// }], // For group or individual chat rooms
+// createdAt: { 
+//     type: Date, 
+//     default: Date.now 
+// }
+// lastSeen: { 
+//     type: Date 
+// }, // To track when the user was last online
